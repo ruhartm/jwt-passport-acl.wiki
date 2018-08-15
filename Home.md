@@ -7,12 +7,14 @@ Stateless Authentication and Authorization Express, Mongoose, Passport, JWT, nod
 - [MongoDB]("https://docs.mongodb.com/manual/installation/")
 
 ## Configuration
+### server/config/config.js
 ***
 To establish a connection to the database, you may configure the database connection parameters in global configuration 
 default is mongodb://localhost:27017/jwtpassauth.
 
 ## Authentication
-Authentication is based on [json web tokens]("https://jwt.io") in file server/config/authenticate.js.
+### server/config/authenticate.js
+Authentication is based on [json web tokens]("https://jwt.io") and passwort-jwt.
 After a successful login the generated token is sent to the requester. To access the protected routes, the requester must sent the token in the header request.
 
 ## JWT Secret
