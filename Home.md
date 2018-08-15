@@ -6,7 +6,7 @@ Stateless Authentication and Authorization Express, Mongoose, Passport, JWT, nod
 - [Node.js]("https://nodejs.org/") >= 8.x
 - [MongoDB]("https://docs.mongodb.com/manual/installation/")
 
-## 
+## Configuration
 ***
 To establish a connection to the database, you may configure the database connection parameters in global configuration 
 default is mongodb://localhost:27017/jwtpassauth.
@@ -22,7 +22,7 @@ The JWT contains encoded information about the user and a signature that, when d
 ## API
 ### Signup: `/users/signup`
 ```
-POST /useers/signup
+POST /users/signup
 Host: localhost:3001
 Content-Type: application/json
 
@@ -31,7 +31,7 @@ Content-Type: application/json
     "password": "password"
 }
 ```
-### Login: `/api/login`
+###Signin: `/users/signin`
 ```
 POST /users/signin
 Host: localhost:3001
