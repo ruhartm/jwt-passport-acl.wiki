@@ -16,7 +16,7 @@ Authentication is based on [json web tokens]("https://jwt.io") and passwort-jwt.
 After a successful login the generated token is sent to the requester. To access the protected routes, the requester must sent the token in the header request.
 
 ## JWT Secret
-The JWT secret key is set in the global configuration file. Edit them to suit your needs
+The JWT secret key is set in the global configuration file. Edit them to suit your needs.
 The JWT contains encoded information about the user and a signature that, when decoded, is validated to ensure that the token has not been tampered with.
 
 ## API
