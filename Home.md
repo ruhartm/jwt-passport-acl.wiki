@@ -31,7 +31,7 @@ Content-Type: application/json
     "password": "password"
 }
 ```
-###Signin: `/users/signin`
+### Signin: `/users/signin`
 ```
 POST /users/signin
 Host: localhost:3001
@@ -44,16 +44,16 @@ Content-Type: application/json
 ```
 
 ## Scripts
-**eslint**
+**eslint extends eslint-config-airbnb-base**
 ```bash
 $ npm run linter 
 contains all of eslint-config-airbnb-base default ESLint rules, including ECMAScript 6+. 
 It requires eslint and eslint-plugin-import
 
-**Build**
+**Development start nodemon**
 ```bash
-$ npm run build
-```
+$ npm run serve
+
 
 
 ## References  
