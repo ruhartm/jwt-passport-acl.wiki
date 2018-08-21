@@ -48,11 +48,13 @@ Content-Type: application/json
 ```bash
 $ npm run linter 
 contains all of eslint-config-airbnb-base default ESLint rules, including ECMAScript 6+. 
-It requires eslint and eslint-plugin-import```
+It requires eslint and eslint-plugin-import
+```
 
 **Development start nodemon**
 ```bash
-$ npm run serve```
+$ npm run serve
+```
 
 
 
