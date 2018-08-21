@@ -48,11 +48,11 @@ Content-Type: application/json
 ```bash
 $ npm run linter 
 contains all of eslint-config-airbnb-base default ESLint rules, including ECMAScript 6+. 
-It requires eslint and eslint-plugin-import
+It requires eslint and eslint-plugin-import```
 
 **Development start nodemon**
 ```bash
-$ npm run serve
+$ npm run serve```
 
 
 
@@ -60,8 +60,8 @@ $ npm run serve
 Blogs and repros about this subject that I enjoy reading.    
 ***
 
-
-* * * [Stateless Auth with Express, Passport, Jwt](https://medium.com/@paul.allies/stateless-auth-with-express-passport-jwt-7a55ffae0a5c)   
-* * * [Node Js JWT Authentication Tutorial From Scratch](https://appdividend.com/2018/02/07/node-js-jwt-authentication-tutorial-scratch)   
-* * * [express-jwt-acl-mongoose-starter from patrickvaler](https://github.com/patrickvaler/express-jwt-acl-mongoose-starter)  
+**Credits to:**
+* [Stateless Auth with Express, Passport, Jwt](https://medium.com/@paul.allies/stateless-auth-with-express-passport-jwt-7a55ffae0a5c)   
+* [Node Js JWT Authentication Tutorial From Scratch](https://appdividend.com/2018/02/07/node-js-jwt-authentication-tutorial-scratch)   
+* [express-jwt-acl-mongoose-starter from patrickvaler](https://github.com/patrickvaler/express-jwt-acl-mongoose-starter)  
 
