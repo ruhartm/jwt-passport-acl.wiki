@@ -52,7 +52,7 @@ Return JSON:
 
 ***
 
-### Protected: `/protected`
+### JWT Protected: `/protected`
 ```
 GET /protected
 Host: localhost:3001
