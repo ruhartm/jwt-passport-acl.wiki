@@ -41,7 +41,19 @@ Content-Type: application/json
     "email": "dummy@nodomain.com",
     "password": "password"
 }
+
+***
+Return request:
+{
+    "success": "Welcome JWT auth Passed",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InJAci5kZSIsImlhdCI6MTUzNTQ1MTg5NSwiZXhwIjozMDcwOTA3MzkwfQ.NttgaHSkIonyyn4_Ds9bl50ltF4g93CSWLLOFRJelYk"
+}
+
+***
+
+
 ```
+
 
 ## Scripts
 **eslint extends eslint-config-airbnb-base**
