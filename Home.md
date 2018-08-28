@@ -44,8 +44,7 @@ Returned JSON:
     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InJAci5kZSIsImlhdCI6MTUzNTQ1MTg5NSwiZXhwIjozMDcwOTA3MzkwfQ.NttgaHSkIonyyn4_Ds9bl50ltF4g93CSWLLOFRJelYk"    
 }    
 
-## Authentication
-### `server/config/authentication.js`
+### Authentication `server/config/authentication.js`
 Authentication is based on [json web tokens]("https://jwt.io") and passwort-jwt.
 After a successful login the generated token is sent to the requester. To access the protected routes, the requester must sent the token in the header request.  
 
