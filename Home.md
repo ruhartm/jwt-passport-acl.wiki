@@ -41,7 +41,7 @@ Content-Type: application/json
     "email": "dummy@nodomain.com",
     "password": "password"
 }
-
+```
 ***
 Return request:
 {
@@ -52,7 +52,7 @@ Return request:
 ***
 
 
-```
+
 
 
 ## Scripts
