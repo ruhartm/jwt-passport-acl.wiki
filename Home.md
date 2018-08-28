@@ -13,8 +13,8 @@ default is mongodb://localhost:27017/jwtpassauth.
 ## Authentication
 ### server/config/authentication.js
 Authentication is based on [json web tokens]("https://jwt.io") and passwort-jwt.
-After a successful login the generated token is sent to the requester. To access the protected routes, the requester must sent the token in the header request.
-We will use the following default exports
+After a successful login the generated token is sent to the requester. To access the protected routes, the requester must sent the token in the header request.  
+We will use the following default exports from authentication.js
 ```
 export default {   
     initialize: () => passport.initialize(),   
