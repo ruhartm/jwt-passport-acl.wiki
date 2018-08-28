@@ -70,6 +70,7 @@ It requires eslint and eslint-plugin-import
 **Development start nodemon**
 ```bash
 $ yarn run serve
+$ yarn run linter
 ```
 
 
