@@ -31,6 +31,7 @@ Content-Type: application/json
     "password": "password"
 }
 ```
+***
 ### Signin: `/users/signin`
 ```
 POST /users/signin
@@ -42,7 +43,7 @@ Content-Type: application/json
     "password": "password"
 }
 ```
-***
+
 Return JSON:   
 {   
     "success": "Welcome JWT auth Passed",   
@@ -51,6 +52,13 @@ Return JSON:
 
 ***
 
+### Protected: `/protected`
+```
+GET /protected
+Host: localhost:3001
+Authorization: Bearer Token 
+Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InJAci5kZSIsImlhdCI6MTUzNTQ1MTg5NSwiZXhwIjozMDcwOTA3MzkwfQ.NttgaHSkIonyyn4_Ds9bl50ltF4g93CSWLLOFRJelYk
+```
 
 
 
