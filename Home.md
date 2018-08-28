@@ -11,7 +11,7 @@ To establish a connection to the database, you may configure the database connec
 default is mongodb://localhost:27017/jwtpassauth.
 
 ## Authentication
-### server/config/authenticate.js
+### server/config/authentication.js
 Authentication is based on [json web tokens]("https://jwt.io") and passwort-jwt.
 After a successful login the generated token is sent to the requester. To access the protected routes, the requester must sent the token in the header request.
 
