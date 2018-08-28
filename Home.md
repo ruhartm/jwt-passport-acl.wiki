@@ -5,12 +5,11 @@ Stateless Authentication and Authorization Express, Mongoose, Passport, JWT, nod
 - [Node.js]("https://nodejs.org/") >= 8.x
 - [MongoDB]("https://docs.mongodb.com/manual/installation/")
 
-## Configuration
-### server/config/config.js
+## Configuration `server/config/config.js`
+### Database
 To establish a connection to the database, you may configure the database connection parameters in global configuration 
 default is mongodb://localhost:27017/jwtpassauth.
-
-## JWT Secret
+### JWT Secret
 The JWT secret key is set in the global configuration file. Edit them to suit your needs.
 The JWT contains encoded information about the user and a signature that, when decoded, is validated to ensure that the token has not been tampered with.
 
