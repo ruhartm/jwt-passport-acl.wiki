@@ -14,6 +14,13 @@ default is mongodb://localhost:27017/jwtpassauth.
 ### server/config/authentication.js
 Authentication is based on [json web tokens]("https://jwt.io") and passwort-jwt.
 After a successful login the generated token is sent to the requester. To access the protected routes, the requester must sent the token in the header request.
+`// default export   
+export default {   
+    initialize: () => passport.initialize(),   
+    authenticate: () => passport.authenticate('jwt', { session: config.jwt.session }),   
+    returnSignJwtToken,   
+    setJwtStrategy   
+};`
 
 ## JWT Secret
 The JWT secret key is set in the global configuration file. Edit them to suit your needs.
