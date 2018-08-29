@@ -2,8 +2,8 @@
 Stateless Authentication and Authorization Express, Mongoose, Passport, JWT, node-acl written in ES6
 
 ## Requirements
-- [Node.js]("https://nodejs.org/") >= 8.x
-- [MongoDB]("https://docs.mongodb.com/manual/installation/")
+- [Node.js](https://nodejs.org/) >= 8.x
+- [MongoDB](https://docs.mongodb.com/manual/installation/)
 - [Postman](https://www.getpostman.com/) or a similar tool to test the requests
 
 ## Configuration 
