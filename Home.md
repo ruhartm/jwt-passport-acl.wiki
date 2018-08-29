@@ -4,7 +4,7 @@ Stateless Authentication and Authorization Express, Mongoose, Passport, JWT, nod
 ## Requirements
 - [Node.js]("https://nodejs.org/") >= 8.x
 - [MongoDB]("https://docs.mongodb.com/manual/installation/")
-- [Postman]("https://www.getpostman.com/") or a similar tool to test the requests
+- [[Postman](https://www.getpostman.com/)] or a similar tool to test the requests
 
 ## Configuration 
 ### global configuration `server/config/config.js`
