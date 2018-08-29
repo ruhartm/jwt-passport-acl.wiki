@@ -37,14 +37,14 @@ Content-Type: application/json
     "email": "dummy@nodomain.com",
     "password": "password"
 }
-```
-we put our access tokens in local storage using  
-`window.localStorage.setItem('token', 'access-token');`  
-and return the token also as JSON:   
+``` 
+`returned JSON token` 
 {   
     "success": "Welcome JWT auth Passed",   
     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InJAci5kZSIsImlhdCI6MTUzNTQ1MTg5NSwiZXhwIjozMDcwOTA3MzkwfQ.NttgaHSkIonyyn4_Ds9bl50ltF4g93CSWLLOFRJelYk"    
 }    
+we can later put our access tokens in local Browser storage using  
+`window.localStorage.setItem('token', 'access-token');` 
 
 ### Authentication `server/config/authentication.js`
 Authentication is based on [json web tokens]("https://jwt.io") and passwort-jwt.
